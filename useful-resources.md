@@ -7,3 +7,7 @@ DCAT-AP-NL 3.0 Specification: [https://docs.geostandaarden.nl/dcat/dcat-ap-nl30/
 Inventarisatie Architectuur Data Ecosystemen: [rapport Inventarisatie Architectuur Data Ecosystemen](https://www.geonovum.nl/uploads/documents/Eindrapport%20Inventarisatie%20Architectuur%20Data%20Ecosystemen%20tbv%20CDO%20IenW_0.pdf)
 
 Data catalogue for testbed 2 by Triply (work in progress): https://nldt.triply.cc/NLDT/
+
+-> there is also a nice tool from Zazuko, called SPEX (SPEX is designed to introspect data within SPARQL endpoints, leveraging the self-describing nature of RDF-based data to enhance your comprehension of the underlying schema.)
+
+You can point SPEX to the Triply store like this: https://spex.zazuko.com/#/?sparqlEndpoint=https://api.nldt.triply.cc/datasets/NLDT/catalog/sparql&forceIntrospection=false&namedGraph
