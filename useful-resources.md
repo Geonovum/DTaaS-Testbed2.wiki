@@ -11,3 +11,16 @@ Data catalogue for testbed 2 by Triply (work in progress): https://nldt.triply.c
 -> there is also a nice tool from Zazuko, called SPEX (SPEX is designed to introspect data within SPARQL endpoints, leveraging the self-describing nature of RDF-based data to enhance your comprehension of the underlying schema.)
 
 You can point SPEX to the Triply store like this: https://spex.zazuko.com/#/?sparqlEndpoint=https://api.nldt.triply.cc/datasets/NLDT/catalog/sparql&forceIntrospection=false&namedGraph
+
+# Metadata supply and demand
+In this section we can record which metadata are offered, and which metadata are needed. 
+
+## Available metadata
+Please list the Digital Twin resources (datasets, services, computational models, ...) for which you have metadata available, including a description of how the metadata can be obtained.
+
+* ...
+
+## Required metadata
+Please list the Digital Twin resources (datasets, services, computational models, ...) for which you require metadata in the data catalogue.
+
+* ...
