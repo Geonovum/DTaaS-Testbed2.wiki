@@ -18,7 +18,7 @@ In this section we can record which metadata are offered, and which metadata are
 ## Available metadata
 Please list the Digital Twin resources (datasets, services, computational models, data catalogues, ...) for which you have metadata available, including a description of how the metadata can be obtained.
 
-* ...
+* [Goudappel Mobility Twin](https://mobilitytwin.goudappel.nl/) ([OGC API landing page](https://mobilitytwin.goudappel.nl/?f=json))
 
 ## Required metadata
 Please list the Digital Twin resources (datasets, services, computational models, ...) for which you require metadata in the data catalogue.
