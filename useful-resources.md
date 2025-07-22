@@ -1,4 +1,4 @@
-Demo catalog: [https://digilab.geocat.live/catalogue/api](https://digilab.geocat.live/catalogue/api)
+Demo catalog: [https://digilab.geocat.live/ogcapi-records](https://digilab.geocat.live/ogcapi-records)
 
 Reference Architecture Document: [https://geonovum.github.io/NLDT-Architectuur](https://geonovum.github.io/NLDT-Architectuur)
 
