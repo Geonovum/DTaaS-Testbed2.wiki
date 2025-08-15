@@ -1,14 +1,12 @@
 ### 🏠 Home
 
 - [[Home]]
-- [[Getting Started]]
-
+- [[Topics-in-the-testbed]]
+- [[useful-resources]]
 ---
 
-### 📚 Documentation
+### 📚 OGC API Records and DCAT
 
-- [[Getting-Started/Installation]]
-- [[Getting-Started/Configuration]]
-- [[API-Reference]]
-  - [[API-Reference/Authentication]]
-  - [[API-Reference/Endpoints]]
+- [[OGC-API-Records-and-DCAT]]
+  - [[OGC-API-Records-and-DCAT/OGC-API-Records-routes]]
+  - [[OGC-API-Records-and-DCAT/OGC-API-Records-dcat-schema]]
