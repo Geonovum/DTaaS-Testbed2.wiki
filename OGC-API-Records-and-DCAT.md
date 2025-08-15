@@ -1,5 +1,11 @@
 # Best Practice OGC API Records implementation DTaaS-Testbed2
 
+[[OGC-API-Records-and-DCAT/OGC-API-Records-routes]]
+
+
+[[OGC-API-Records-and-DCAT/OGC-API-Records-dcat-schema]]
+
+
 ![OGC API Architecture](https://github.com/Geonovum/DTaaS-Testbed2/blob/main/media/resources-ogcapi.png)
 
 
