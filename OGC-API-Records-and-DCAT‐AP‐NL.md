@@ -1,6 +1,7 @@
 To be able to consistently serve DCAT-AP-NL conformant metadata from a OGC API Records catalog we define a couple of extra rules.
 These rules together form the DCAT-AP-NL profile for OGC API Records.
 
+
 ## Profile parameter
 
 A metadata records may have several different serialisations if various metadata standards (iso-19115, dcat-ap-nl, mobilityDCAT, ...)
