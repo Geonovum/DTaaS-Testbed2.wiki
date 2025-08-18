@@ -7,11 +7,45 @@ These rules together form the DCAT-AP-NL profile for OGC API Records.
 
 ## Use of conformsTo
 
+The conformsTo property is defined as optional in the code OGC API Records specification. To be able to identify that a record conforms to the DCAT-AP-NL implementation the conformsTo property will always be used.
 
-## Seperation of Dataset, Distribution and Dataservice in individual /item records
+```"conformsTo": [
+    "http://www.opengis.net/spec/ogcapi-records-1/1.0/req/record-core",
+    "http://modellen.geostandaarden.nl/dcat-ap-nl/"
+  ],
+  "properties": {
+      "type": "dcat:Dataset",
+      "identifier": "dataset-1234",
+      "distribution": "distribution-1234"
+       ....
+      }
+```
+```"conformsTo": [
+    "http://www.opengis.net/spec/ogcapi-records-1/1.0/req/record-core",
+    "http://modellen.geostandaarden.nl/dcat-ap-nl/"
+  ],
+  "properties": {
+      "type": "dcat:Distribution",
+      "identifier": "distribution-1234",
+       ....
+      }
+```
 
+## Separation of Dataset, Distribution and Dataservice in individual /item records
+
+DCAT metadata is structured in several different classes.
+
+![DCAT Classes](https://github.com/Geonovum/DTaaS-Testbed2/blob/main/media/overzicht%20klassen.png)
+
+We recognize that there is a need for an individual dcat:distributions to describe metadata. We want to be able to address individual dcat:distributions.
+Therefore each dcat:distribution becomes a separate item in the Collection.
+
+The dcat:distribution will have a link to a dcat:dataset item and if applicable a link to a dcat:dataservice item.
 
 ## Use of Link templates
+
+Link templates can be used to refer to other items for easy navigation (as described in de specification).
+While it is technically possible to create links to several endpoints (that are not described by an OGC API Records item) we consider that an anti-pattern. So a link to a (wms, wfs) endpoint will also have a corresponding catalog item.
 
 
 
