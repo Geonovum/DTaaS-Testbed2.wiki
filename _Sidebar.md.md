@@ -9,4 +9,4 @@
 
 - [[OGC-API-Records-and-DCAT]]
   - [[OGC-API-Records-and-DCAT/OGC-API-Records-routes]]
-  - [[OGC-API-Records-and-DCAT/OGC-API-Records-dcat-schema]]
+  - [[OGC-API-Records-and-DCAT/OGC-API-Records-and-DCAT-AP-NL]]
