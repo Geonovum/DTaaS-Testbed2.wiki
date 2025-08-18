@@ -3,6 +3,9 @@ These rules together form the DCAT-AP-NL profile for OGC API Records.
 
 ## Profile parameter
 
+A metadata records may have several different serialisations if various metadata standards (iso-19115, dcat-ap-nl, mobilityDCAT, ...)
+The profile parameter will be used to distinguish between the different metadata 'flavours'.
+For DCAT-AP-NL the uri 'http://modellen.geostandaarden.nl/dcat-ap-nl/' can be used
 
 
 ## Use of conformsTo
