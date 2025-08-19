@@ -51,5 +51,8 @@ The dcat:distribution will have a link to a dcat:dataset item and if applicable 
 Link templates can be used to refer to other items for easy navigation (as described in de specification).
 While it is technically possible to create links to several endpoints (that are not described by an OGC API Records item) we consider that an anti-pattern. So a link to a (wms, wfs) endpoint will also have a corresponding catalog item.
 
+# Examples
 
+Work in progress...
+initial examples to be found here: https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile
 
