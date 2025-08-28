@@ -21,22 +21,18 @@ The conformsTo property is defined as optional in the code OGC API Records speci
     "http://modellen.geostandaarden.nl/dcat-ap-nl/"
   ],
   "properties": {
-      "type": "dcat:Dataset",
-      "identifier": "dataset-1234",
-      "distribution": "distribution-1234"
        ....
       }
 ```
-```"conformsTo": [
-    "http://www.opengis.net/spec/ogcapi-records-1/1.0/req/record-core",
-    "http://modellen.geostandaarden.nl/dcat-ap-nl/"
-  ],
-  "properties": {
-      "type": "dcat:Distribution",
-      "identifier": "distribution-1234",
-       ....
-      }
-```
+
+# Patterns to be researched/decided
+
+> From a linked data perspective it make sense to structure the metadata in 'fine grained' / atomic units...
+This means a pattern where Dataset, Distribution and Dataservice are individual /item records
+
+> From a current (ISO19115) metadata perspective /items would be structured as datasets with nested distributions/dataservices
+
+Both patterns have pros and cons. So the current state of play is that we would like to research those patterns further to learn what works best.
 
 ## Separation of Dataset, Distribution and Dataservice in individual /item records
 
@@ -49,13 +45,17 @@ Therefore each dcat:distribution becomes a separate item in the Collection.
 
 The dcat:distribution will have a link to a dcat:dataset item and if applicable a link to a dcat:dataservice item.
 
+see https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile for an example how this would look.
+
+## Datasets with nested Distributions/Dataservices
+
+The other (maybe more 'classic' viewpoint) would be to structure an /item as a dcat:Dataservice with nested information on Distributions and Dataservices.
+This 'granularity' would be more in line with current Metadata catalog implementations. 
+
+See https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile for an example how this would look.
+
 ## Use of Link templates
 
 Link templates can be used to refer to other items for easy navigation (as described in de specification).
-While it is technically possible to create links to several endpoints (that are not described by an OGC API Records item) we consider that an anti-pattern. So a link to a (wms, wfs) endpoint will also have a corresponding catalog item.
-
-# Examples
-
-Work in progress...
-initial examples to be found here: https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile
+While it is technically possible to create links to several endpoints (that are not described by an OGC API Records item) we consider that an anti-pattern. So a link to a (wms, wfs) endpoint will also have a corresponding metadata in the properties section of the /item.
 
