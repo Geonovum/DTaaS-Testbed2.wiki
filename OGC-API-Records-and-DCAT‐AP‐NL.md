@@ -45,14 +45,14 @@ Therefore each dcat:distribution becomes a separate item in the Collection.
 
 The dcat:distribution will have a link to a dcat:dataset item and if applicable a link to a dcat:dataservice item.
 
-see https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile for an example how this would look.
+see https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile/finegrained_items for an example how this would look.
 
 ## Datasets with nested Distributions/Dataservices
 
 The other (maybe more 'classic' viewpoint) would be to structure an /item as a dcat:Dataservice with nested information on Distributions and Dataservices.
 This 'granularity' would be more in line with current Metadata catalog implementations. 
 
-See https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile for an example how this would look.
+See https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile/classic_items for an example how this would look.
 
 ## Use of Link templates
 
