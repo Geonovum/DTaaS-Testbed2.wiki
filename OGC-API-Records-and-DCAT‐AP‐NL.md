@@ -51,8 +51,6 @@ Therefore each dcat:distribution becomes a separate item in the Collection.
 
 The dcat:distribution will have a link to a dcat:dataset item and if applicable a link to a dcat:dataservice item.
 
-see https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile/finegrained_items for an example how this would look.
-
 Dataset item:
 ```
 {
@@ -100,14 +98,15 @@ Distribution item:
         "applicableLegislation" : "http://data.europa.eu/eli/reg_impl/2023/138/oj",
 ...
 ```
+
+see https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile/finegrained_items for an example how this would look.
+
 A further implementation detail is the decision to split Datasets, Distributions and Dataservices in different Collections. Or to organize Collections 'thematically' and have Datasets, Distributions and Dataservices that belong together in the same Collection.
 
 ## Datasets with nested Distributions/Dataservices
 
 The other (maybe more 'classic' viewpoint) would be to structure an /item as a dcat:Dataservice with nested information on Distributions and Dataservices.
 This 'granularity' would be more in line with current Metadata catalog implementations. 
-
-See https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile/classic_items for an example how this would look.
 
 Nested Dataset with distribution item:
 ```
@@ -148,6 +147,7 @@ Nested Dataset with distribution item:
         }
 ...
 ```
+See https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile/classic_items for an example how this would look.
 
 When using this pattern the properties list should contain the mandatory DCAT attributes (like distribution.accessURL) which would then be also listed in the Links section. This way the applicable metadata on distributions and dataservices can be provided. (which would not be the case if distributions are only linked in the Links section)
 
