@@ -100,7 +100,7 @@ Distribution item:
         "applicableLegislation" : "http://data.europa.eu/eli/reg_impl/2023/138/oj",
 ...
 ```
-
+A further implementation detail is the decision to split Datasets, Distributions and Dataservices in different Collections. Or to organize Collections 'thematically' and have Datasets, Distributions and Dataservices that belong together in the same Collection.
 
 ## Datasets with nested Distributions/Dataservices
 
@@ -148,6 +148,8 @@ Nested Dataset with distribution item:
         }
 ...
 ```
+
+When using this pattern the properties list should contain the mandatory DCAT attributes (like distribution.accessURL) which would then be also listed in the Links section. This way the applicable metadata on distributions and dataservices can be provided. (which would not be the case if distributions are only linked in the Links section)
 
 ## Use of Link templates
 
