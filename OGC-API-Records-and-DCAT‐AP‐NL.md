@@ -47,12 +47,101 @@ The dcat:distribution will have a link to a dcat:dataset item and if applicable 
 
 see https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile/finegrained_items for an example how this would look.
 
+Dataset item:
+```
+{
+    "type":"Feature",
+    "conformsTo":[
+        "http://www.opengis.net/spec/ogcapi-records-1/1.0/req/record-core",
+        "http://modellen.geostandaarden.nl/dcat-ap-nl/"
+    ],
+    "id":"urn:xkdc:ds:nl.knmi::waarneemstations",
+    "geometry":null,
+    "properties":{
+        "type": "dcat:Dataset",
+        "distribution": "urn:xkdc:ds:nl.knmi::waarneemstations/5/Distribution",
+...
+ },
+    "links":[
+ {
+            "type":"application/json",
+            "rel":"distribution",
+            "title":"A distribution of this dataset",
+            "href":"[http://localhost:5000?f=json](http://localhost:5000/collections/catalog/items/urn:xkdc:ds:nl.knmi::waarneemstations?f=json)"
+        },
+        {
+            "rel":"self",
+            "type":"application/geo+json",
+            "title":"This document as JSON",
+            "href":"http://localhost:5000/collections/catalog/items/urn:xkdc:ds:nl.knmi::waarneemstations/Distribution?f=json"
+        },
+...
+```
+Distribution item:
+```
+{
+    "type":"Feature",
+    "conformsTo":[
+        "http://www.opengis.net/spec/ogcapi-records-1/1.0/req/record-core",
+        "http://modellen.geostandaarden.nl/dcat-ap-nl/"
+    ],
+    "id":"urn:xkdc:ds:nl.knmi::waarneemstations/Distribution",
+    "geometry":null,
+    "properties":{
+        "type": "dcat:Distribution",
+        "accessService": "urn:xkdc:ds:nl.knmi::waarneemstations/Dataservice",
+        "accessURL":  "https://dataplatform.knmi.nl/catalog/datasets/index.html?x-dataset=waarneemstations&x-dataset-version=5",
+        "applicableLegislation" : "http://data.europa.eu/eli/reg_impl/2023/138/oj",
+...
+```
+
+
 ## Datasets with nested Distributions/Dataservices
 
 The other (maybe more 'classic' viewpoint) would be to structure an /item as a dcat:Dataservice with nested information on Distributions and Dataservices.
 This 'granularity' would be more in line with current Metadata catalog implementations. 
 
 See https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile/classic_items for an example how this would look.
+
+Nested Dataset with distribution item:
+```
+{
+    "type":"Feature",
+    "conformsTo":[
+        "http://www.opengis.net/spec/ogcapi-records-1/1.0/req/record-core",
+        "http://modellen.geostandaarden.nl/dcat-ap-nl/"
+    ],
+    "id":"urn:xkdc:ds:nl.knmi::waarneemstations",
+    "geometry":null,
+    "properties":{
+        "type": "dcat:Dataset",
+...
+         "distribution" :{
+            "type": "dcat:Distribution",
+            "accessURL":  "https://dataplatform.knmi.nl/catalog/datasets/index.html?x-dataset=waarneemstations&x-dataset-version=5",
+            "applicableLegislation" : "http://data.europa.eu/eli/reg_impl/2023/138/oj",
+...
+         "dataservice":{
+            "type": "dcat:Dataservice",
+            "servesDataset": "urn:xkdc:ds:nl.knmi::waarneemstations",
+            "conformsTo": "https://ogcapi.ogc.org/features/",
+            "endpointDescription ": "http://localhost:5000/collections/knmi_meetstations",
+...
+   "links":[
+        {
+            "rel":"distribution",
+            "type":"application/json",
+            "title":"Waarneemstations",
+            "href":"https://api.dataplatform.knmi.nl/open-data/v1/datasets/waarneemstations/versions/5/files"
+        },
+        {
+            "rel":"dataservice",
+            "type":"application/json",
+            "title":"Waarneemstations - Dataservice",
+            "href":"http://localhost:5000/collections/knmi_meetstations/items"
+        }
+...
+```
 
 ## Use of Link templates
 
