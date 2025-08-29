@@ -27,18 +27,24 @@ The conformsTo property is defined as optional in the code OGC API Records speci
 
 # Patterns to be researched/decided
 
-> From a linked data perspective it make sense to structure the metadata in 'fine grained' / atomic units...
-This means a pattern where Dataset, Distribution and Dataservice are individual /item records
+> From a linked data perspective it make sense to structure the metadata in 'fine grained' / atomic units.
+This could translate in a pattern where Dataset, Distribution and Dataservice are individual /item records in a OGC API Records implementation
 
 > From a current (ISO19115) metadata perspective /items would be structured as datasets with nested distributions/dataservices
 
 Both patterns have pros and cons. So the current state of play is that we would like to research those patterns further to learn what works best.
 
-## Separation of Dataset, Distribution and Dataservice in individual /item records
-
 DCAT metadata is structured in several different classes.
 
 ![DCAT Classes](https://github.com/Geonovum/DTaaS-Testbed2/blob/main/media/overzicht%20klassen.png)
+
+ISO 19115 based metadata typically has the distribution information encoded in the same structure (with potentially using ISO 19119 to describe services)
+![ISO 19115 structure](https://github.com/Geonovum/DTaaS-Testbed2/blob/main/media/ISO-19115-1-high-level-metadata-structure.png)
+
+From these paradigms two potential patterns emerge for implementation in OGC API Records:
+
+## Separation of Dataset, Distribution and Dataservice in individual /item records
+
 
 We recognize that there is a need for an individual dcat:distributions to describe metadata. We want to be able to address individual dcat:distributions.
 Therefore each dcat:distribution becomes a separate item in the Collection.
