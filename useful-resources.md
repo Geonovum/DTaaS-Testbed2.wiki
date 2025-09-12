@@ -23,4 +23,15 @@ Please list the Digital Twin resources (datasets, services, computational models
 ## Required metadata
 Please list the Digital Twin resources (datasets, services, computational models, ...) for which you require metadata in the data catalogue.
 
+## Available data 
+* Goudappel/Dat.mobility (for Gineke, in Dutch)
+   * data sets: verkeersintensiteiten op elk wegvlak in Nederland, voor alle modaliteiten (OV, auto, fiets, voetganger), op elk moment (datum & tijd), onder elke weersomstandigheid. Daarnaast kunnen het ook nog filteren op motief (woon-werk, school, winkel, ... )
+   * processes:
+       * uitsnede maken van een gebied t.b.v. de andere processen (mini-orchestration)
+       * afsluiten van een weg -> nieuwe verkeersintensiteiten
+    * we kunnen relatief snel de volgende functies toevoegen:
+        * CO2 uitstoot per weg (erg simpel rekenmodel)
+        * veiligheidsindicatoren per weg (26 stuks) (een pilot-versie)
+
+
 * ...
