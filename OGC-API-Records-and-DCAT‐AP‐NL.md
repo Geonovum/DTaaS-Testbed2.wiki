@@ -166,8 +166,8 @@ See https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile/clas
 
 When using this pattern the properties list should contain the mandatory DCAT attributes (like distribution.accessURL) which would then be also listed in the Links section. This way the applicable metadata on distributions and dataservices can be provided. (which would not be the case if distributions are only linked in the Links section)
 
-## Use of Link templates
+## Use of Links section
 
-Link templates can be used to refer to other items for easy navigation (as described in de specification).
-While it is technically possible to create links to several endpoints (that are not described by an OGC API Records item) we consider that an anti-pattern. So a link to a (wms, wfs) endpoint will also have a corresponding metadata in the properties section of the /item.
+Links can be used to refer to other items for easy navigation (as described in de specification).
+While it is possible to create links to several resources that are not described by an OGC API Records item we consider that an anti-pattern. So a link to a (wms, wfs) endpoint will also have corresponding metadata in the properties section of the /item.
 
