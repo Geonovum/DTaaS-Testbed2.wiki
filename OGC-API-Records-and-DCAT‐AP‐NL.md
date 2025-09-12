@@ -121,10 +121,17 @@ Nested Dataset with distribution item:
     "properties":{
         "type": "dcat:Dataset",
 ...
-         "distribution" :{
+
+         "distributions" :[
+           {
             "type": "dcat:Distribution",
             "accessURL":  "https://dataplatform.knmi.nl/catalog/datasets/index.html?x-dataset=waarneemstations&x-dataset-version=5",
-            "applicableLegislation" : "http://data.europa.eu/eli/reg_impl/2023/138/oj",
+            "applicableLegislation" : "http://data.europa.eu/eli/reg_impl/2023/138/oj"
+           },
+           {
+            "type": "dcat:Distribution",
+            "accessURL":  "https://another.distribution"
+           }
 ...
          "dataservice":{
             "type": "dcat:Dataservice",
@@ -134,13 +141,19 @@ Nested Dataset with distribution item:
 ...
    "links":[
         {
-            "rel":"distribution",
+            "rel":"describes",
             "type":"application/json",
             "title":"Waarneemstations",
             "href":"https://api.dataplatform.knmi.nl/open-data/v1/datasets/waarneemstations/versions/5/files"
         },
         {
-            "rel":"dataservice",
+            "rel":"describes",
+            "type":"download",
+            "title":"Waarneemstations",
+            "href":"https://another.distribution"
+        },
+        {
+            "rel":"describes",
             "type":"application/json",
             "title":"Waarneemstations - Dataservice",
             "href":"http://localhost:5000/collections/knmi_meetstations/items"
@@ -148,6 +161,8 @@ Nested Dataset with distribution item:
 ...
 ```
 See https://github.com/Geonovum/DTaaS-Testbed2/tree/main/dcat-ap-nl-profile/classic_items for an example how this would look.
+
+**Also, another more complete (BAG) example can be found in the repo as well: https://github.com/Geonovum/DTaaS-Testbed2/blob/main/dcat-ap-nl-profile/bag_example/bag.geojson**
 
 When using this pattern the properties list should contain the mandatory DCAT attributes (like distribution.accessURL) which would then be also listed in the Links section. This way the applicable metadata on distributions and dataservices can be provided. (which would not be the case if distributions are only linked in the Links section)
 
