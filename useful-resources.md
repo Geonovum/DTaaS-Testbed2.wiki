@@ -33,7 +33,7 @@ Please list the Digital Twin resources (datasets, services, computational models
         * CO2 uitstoot per weg (erg simpel rekenmodel)
         * veiligheidsindicatoren per weg (26 stuks) (een pilot-versie)
 * Analyze
-   * Process:
+   * Process (let op: laden duurt soms lang; service staat niet standaard aan) :
        * type: dcat:Dataservice
        * title: Woning binnen 300m van koele plek
        * endpointUrl: https://apim-dtp-001.azure-api.net/beleidsnormen/demo/processes/regel_300
